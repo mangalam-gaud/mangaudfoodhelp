@@ -1,0 +1,32 @@
+# Dependencies & Build Outputs
+node_modules/
+build/
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Local Runtime State & Caches
+.data/
+.cache/
+.playwright-cli/
+tmp/
+temp/
+
+# OS, Editor & Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+

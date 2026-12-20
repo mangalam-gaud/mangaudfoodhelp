@@ -1,0 +1,12 @@
+{
+  "name": "Mangaud FoodHelp",
+  "description": "Food for Everyone — free multilingual real-time surplus meal sharing connecting Mumbai hotels, canteens, NGOs, and residents.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

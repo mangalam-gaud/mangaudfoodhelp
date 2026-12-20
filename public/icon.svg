@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="mfh-bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#25211C"/>
+      <stop offset="55%" stop-color="#141210"/>
+      <stop offset="100%" stop-color="#0B0A08"/>
+    </radialGradient>
+    <linearGradient id="mfh-gold" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2DC9F"/>
+      <stop offset="32%" stop-color="#D4AF5A"/>
+      <stop offset="68%" stop-color="#9E762D"/>
+      <stop offset="100%" stop-color="#E6C677"/>
+    </linearGradient>
+    <linearGradient id="mfh-gold-v" x1="256" y1="92" x2="256" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E4AE"/>
+      <stop offset="48%" stop-color="#C8A252"/>
+      <stop offset="100%" stop-color="#8B6628"/>
+    </linearGradient>
+    <linearGradient id="mfh-ivory" x1="256" y1="190" x2="256" y2="378" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EDE4D3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep obsidian base -->
+  <rect width="512" height="512" rx="116" fill="url(#mfh-bg)"/>
+
+  <!-- Double-line brushed gold squircle bezel -->
+  <rect x="44" y="44" width="424" height="424" rx="92" stroke="url(#mfh-gold)" stroke-width="8"/>
+  <rect x="64" y="64" width="384" height="384" rx="76" stroke="url(#mfh-gold)" stroke-opacity="0.72" stroke-width="4.5"/>
+
+  <!-- Champagne-gold diamond apex star -->
+  <path
+    d="M256 96L266.5 123.5L294 134L266.5 144.5L256 172L245.5 144.5L218 134L245.5 123.5L256 96Z"
+    fill="url(#mfh-gold-v)"
+  />
+
+  <!-- Symmetrical cloche dome outer & inner ribs -->
+  <path
+    d="M128 294C128 221 185 186 256 186C327 186 384 221 384 294"
+    stroke="url(#mfh-gold)"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <path
+    d="M256 186C222 214 198 250 188 294"
+    stroke="url(#mfh-gold)"
+    stroke-width="7.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M256 186C290 214 314 250 324 294"
+    stroke="url(#mfh-gold)"
+    stroke-width="7.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Ivory lotus hospitality petals inside dome -->
+  <path
+    d="M138 294C146 270 170 256 198 264C212 271 224 282 232 294H138Z"
+    fill="url(#mfh-ivory)"
+  />
+  <path
+    d="M374 294C366 270 342 256 314 264C300 271 288 282 280 294H374Z"
+    fill="url(#mfh-ivory)"
+  />
+  <path
+    d="M174 294C172 252 192 224 222 218C236 238 246 264 250 294H174Z"
+    fill="url(#mfh-ivory)"
+  />
+  <path
+    d="M338 294C340 252 320 224 290 218C276 238 266 264 262 294H338Z"
+    fill="url(#mfh-ivory)"
+  />
+  <path
+    d="M256 208C230 232 218 262 224 294H288C294 262 282 232 256 208Z"
+    fill="url(#mfh-ivory)"
+    stroke="url(#mfh-gold)"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+
+  <!-- Precision gold horizon serving bar -->
+  <rect x="116" y="302" width="280" height="11" rx="5.5" fill="url(#mfh-gold)"/>
+
+  <!-- Shared harvest bowl with gold ribs and pedestal foot -->
+  <path
+    d="M126 322H386C374 374 322 406 256 406C190 406 138 374 126 322Z"
+    fill="url(#mfh-ivory)"
+    stroke="url(#mfh-gold)"
+    stroke-width="10"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M214 322C210 356 222 384 236 402"
+    stroke="url(#mfh-gold)"
+    stroke-width="7.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M298 322C302 356 290 384 276 402"
+    stroke="url(#mfh-gold)"
+    stroke-width="7.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M206 404C214 396 228 394 256 394C284 394 298 396 306 404L312 418H200L206 404Z"
+    fill="url(#mfh-gold-v)"
+  />
+</svg>
